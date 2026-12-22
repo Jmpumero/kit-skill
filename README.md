@@ -8,7 +8,7 @@ otro arnés o otro proyecto.
 
 ## Contenido
 
-### Skills (10)
+### Skills (11)
 
 | Skill | Evita |
 |---|---|
@@ -17,6 +17,7 @@ otro arnés o otro proyecto.
 | `feature-planning` | escribir código sobre suposiciones; presentar opciones sin pros, contras ni ejemplo |
 | `bug-policy` | arreglar un defecto ajeno o parchearlo en silencio |
 | `diagnosing-bugs` | adivinar la causa en vez de aislarla |
+| `domain-modeling` | términos del dominio sin fijar o decisiones durables sin glosario ni ADR |
 | `language-policy` | mezclar el idioma del usuario con el de los artefactos |
 | `authoring-skills` | escribir skills sin un fallo previo que las justifique |
 | `summarizing-modules` | resúmenes de módulo que copian el diff o se quedan obsoletos |
@@ -71,7 +72,7 @@ Resumen de las tres carpetas:
 
 | Carpeta | Qué es | Quién la instala |
 |---|---|---|
-| `skills_propias_globales/` | Nuestras 10 skills de proceso | Siempre |
+| `skills_propias_globales/` | Nuestras 11 skills de proceso | Siempre |
 | `skills_terceros/` | 8 skills de terceros ya descargadas, con commit y licencia | Sí, con las propias; antes se verifica su repo de origen |
 | `skills_opcionales/` | Solo enlaces: 10 entradas (9 instalables + 1 deprecada) que aún no se copian | Solo si el repo usa esa tecnología |
 
